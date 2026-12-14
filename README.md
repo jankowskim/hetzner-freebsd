@@ -1,6 +1,6 @@
 # FreeBSD on Hetzner Cloud
 
-Automated [Packer](https://www.packer.io/) pipeline that builds FreeBSD snapshots** on [Hetzner Cloud](https://www.hetzner.com/cloud) with ZFS root filesystem and security hardening.
+Automated [Packer](https://www.packer.io/) pipeline that builds FreeBSD snapshots on [Hetzner Cloud](https://www.hetzner.com/cloud) with ZFS root filesystem and security hardening.
 
 Hetzner Cloud doesn't offer FreeBSD as a native OS option. This project downloads an official FreeBSD VM image, writes it to a cloud server's disk, converts the root filesystem from UFS to ZFS, applies security hardening, and saves the result as a reusable snapshot.
 
@@ -166,7 +166,7 @@ These values are written to `/etc/sysctl.conf` and persist across reboots. Witho
 
 1. Go to **Servers** > **Add Server**
 2. Under **Image**, select the **Snapshots** tab
-3. Choose **"FreeBSD 14.2-RELEASE x86 ZFS"**
+3. Choose **"FreeBSD 15.0-RELEASE x86 ZFS"**
 4. Select your SSH key and server type
 5. Create the server
 
